@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daniella.BizTech | Portfolio</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-error-container": "#93000a",
+                        "surface-container": "#eceef0",
+                        "on-secondary-container": "#4b637e",
+                        "secondary": "#49607c",
+                        "on-tertiary-fixed-variant": "#004f4f",
+                        "on-surface-variant": "#43474f",
+                        "on-secondary-fixed": "#011d35",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-tint": "#405f91",
+                        "on-secondary-fixed-variant": "#314863",
+                        "inverse-primary": "#a9c7ff",
+                        "on-primary-container": "#7594ca",
+                        "surface-dim": "#d8dadc",
+                        "surface-container-highest": "#e0e3e5",
+                        "secondary-fixed": "#d1e4ff",
+                        "tertiary-container": "#003232",
+                        "surface-variant": "#e0e3e5",
+                        "outline-variant": "#c4c6d0",
+                        "surface-container-low": "#f2f4f6",
+                        "tertiary-fixed": "#93f2f2",
+                        "surface": "#f7f9fb",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "primary": "#001736",
+                        "primary-fixed": "#d6e3ff",
+                        "tertiary-fixed-dim": "#76d6d5",
+                        "tertiary": "#001b1b",
+                        "error": "#ba1a1a",
+                        "on-background": "#191c1e",
+                        "background": "#f7f9fb",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#2d3133",
+                        "secondary-fixed-dim": "#b0c9e8",
+                        "on-tertiary-fixed": "#002020",
+                        "surface-container-high": "#e6e8ea",
+                        "on-primary-fixed-variant": "#264778",
+                        "primary-container": "#002b5b",
+                        "outline": "#747780",
+                        "inverse-on-surface": "#eff1f3",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#3da2a1",
+                        "secondary-container": "#c7dfff",
+                        "on-surface": "#191c1e",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#f7f9fb"
+                    },
+                    fontFamily: {
+                        "headline": ["Newsreader", "serif"],
+                        "body": ["Manrope", "sans-serif"],
+                        "label": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #001736 0%, #002b5b 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-sm shadow-blue-900/5">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+<div class="text-2xl font-headline italic text-blue-950">Daniella.BizTech</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 font-medium hover:text-blue-800 transition-colors font-body" href="index.html">Home</a>
+<a class="text-slate-600 font-medium hover:text-blue-800 transition-colors font-body" href="about.html">About</a>
+<a class="text-blue-900 font-bold border-b-2 border-blue-900 pb-1 font-body" href="projects.html">Projects</a>
+<a class="text-slate-600 font-medium hover:text-blue-800 transition-colors font-body" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="signature-gradient text-on-primary px-6 py-2 rounded-md font-medium text-sm transition-all duration-300 hover:opacity-90 active:scale-95">
+                    Hire Me
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-24 min-h-screen flex flex-col">
+<!-- Hero Section -->
+<section class="flex-grow flex items-center py-20 px-8">
+<div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<!-- Hero Content -->
+<div class="lg:col-span-7 space-y-8">
+<div class="inline-flex items-center gap-2 bg-tertiary-container/10 px-3 py-1 rounded-full">
+<span class="text-[10px] uppercase tracking-[0.2em] font-bold text-on-tertiary-container font-label">Business Technology Specialist</span>
+<div class="w-1 h-1 rounded-full bg-on-tertiary-container"></div>
+<span class="text-[10px] uppercase tracking-[0.2em] font-bold text-on-tertiary-container font-label">Nu-Vision High School</span>
+</div>
+<h1 class="text-6xl md:text-8xl font-headline text-primary leading-[1.1] tracking-tight">
+                        Bridging <span class="italic">Business</span> and Technology
+                    </h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-body max-w-2xl leading-relaxed">
+                        Meet Daniella, a Business Technology student at <span class="font-bold text-primary">Nu-Vision High School</span> specializing in operational efficiency and digital strategy.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="signature-gradient text-on-primary px-8 py-4 rounded-xl font-bold flex items-center gap-3 transition-all hover:shadow-lg hover:shadow-primary/20 group">
+                            View My Projects
+                            <span class="material-symbols-outlined text-lg group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="bg-surface-container-high text-primary px-8 py-4 rounded-xl font-bold hover:bg-surface-container-highest transition-colors">
+                            View Resume
+                        </button>
+</div>
+<!-- Trust Bar / Stats -->
+<div class="pt-12 grid grid-cols-3 gap-8 border-t border-outline-variant/20">
+<div>
+<div class="text-3xl font-headline text-primary">4.0</div>
+<div class="text-xs uppercase tracking-widest text-slate-500 font-label mt-1">GPA Academic</div>
+</div>
+<div>
+<div class="text-3xl font-headline text-primary">12+</div>
+<div class="text-xs uppercase tracking-widest text-slate-500 font-label mt-1">Tech Projects</div>
+</div>
+<div>
+<div class="text-3xl font-headline text-primary">2024</div>
+<div class="text-xs uppercase tracking-widest text-slate-500 font-label mt-1">Candidate</div>
+</div>
+</div>
+</div>
+<!-- Hero Image Container -->
+<div class="lg:col-span-5 relative">
+<!-- Decorative Element -->
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-secondary-container/30 rounded-full blur-3xl -z-10"></div>
+<div class="absolute -bottom-10 -left-10 w-48 h-48 bg-tertiary-fixed-dim/20 rounded-full blur-2xl -z-10"></div>
+<!-- Main Image Frame -->
+<div class="relative bg-surface-container-low rounded-2xl overflow-hidden aspect-[4/5] shadow-2xl shadow-primary/10">
+<img alt="Daniella Portrait" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Professional portrait ..." src="images/profile.JPG"/>
+<!-- Floating Achievement Card -->
+<div class="absolute bottom-6 left-6 right-6 bg-white/80 backdrop-blur-md p-4 rounded-xl flex items-center gap-4 border border-white/50">
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined" data-icon="school" data-weight="fill">school</span>
+</div>
+<div>
+<div class="text-sm font-bold text-primary font-body">Nu-Vision Scholar</div>
+<div class="text-xs text-on-surface-variant font-label">Class of 2024 Distinction</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Projects Section (Asymmetric Grid) -->
+<section class="bg-surface-container-low py-24 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div class="max-w-xl">
+<h2 class="text-xs uppercase tracking-[0.3em] font-bold text-on-tertiary-container font-label mb-4">Case Studies</h2>
+<h3 class="text-4xl md:text-5xl font-headline text-primary">Where analysis meets automation.</h3>
+</div>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 group flex items-center gap-2" href="#">
+                        View All Archives
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform" data-icon="north_east">north_east</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Featured Card 1 -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[16/9] relative overflow-hidden">
+<img alt="Project One" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Modern office space ..." src="images/project1.JPG"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-primary/90 text-on-primary text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest backdrop-blur-sm font-label">Automation</span>
+</div>
+</div>
+<div class="p-8">
+<h4 class="text-2xl font-headline text-primary mb-3">Enterprise Resource Optimization</h4>
+<p class="text-on-surface-variant line-clamp-2 font-body mb-6">Implementing a centralized dashboard system for school-wide inventory tracking using cloud technologies. This project solved inventory discrepancies and improved resource allocation efficiency by 40%.</p>
+<div class="flex gap-4">
+<span class="text-xs font-bold text-on-tertiary-fixed-variant bg-tertiary-fixed-dim/30 px-3 py-1 rounded">Python</span>
+<span class="text-xs font-bold text-on-tertiary-fixed-variant bg-tertiary-fixed-dim/30 px-3 py-1 rounded">SQL</span>
+<span class="text-xs font-bold text-on-tertiary-fixed-variant bg-tertiary-fixed-dim/30 px-3 py-1 rounded">PowerBI</span>
+</div>
+<div class="mt-4 text-sm text-on-surface-variant">
+<strong>Purpose:</strong> Streamline school operations by digitizing inventory management.<br>
+<strong>Impact:</strong> Reduced manual tracking time by 60% and prevented stockouts.
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Card 2 -->
+<div class="md:col-span-4 group cursor-pointer">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden h-full transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img alt="Project Two" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of a tablet screen showing financial growth charts and business strategy notes in a clean modern setting" src="images/project2.JPG"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-primary/90 text-on-primary text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest backdrop-blur-sm font-label">FinTech</span>
+</div>
+</div>
+<div class="p-8">
+<h4 class="text-2xl font-headline text-primary mb-3">Student Ledger System</h4>
+<p class="text-on-surface-variant font-body mb-6">A secure transaction portal designed for internal high school micro-economies, enabling safe peer-to-peer transactions.</p>
+<div class="flex flex-wrap gap-2">
+<span class="text-xs font-bold text-on-tertiary-fixed-variant bg-tertiary-fixed-dim/30 px-3 py-1 rounded">Node.js</span>
+<span class="text-xs font-bold text-on-tertiary-fixed-variant bg-tertiary-fixed-dim/30 px-3 py-1 rounded">UX Design</span>
+</div>
+<div class="mt-4 text-sm text-on-surface-variant">
+<strong>Purpose:</strong> Create a platform for students to manage virtual currency and learn financial literacy.<br>
+<strong>Impact:</strong> Processed 500+ transactions securely, teaching real-world financial concepts.
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Card 3 -->
+<div class="md:col-span-12 group cursor-pointer mt-8">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden transition-all duration-500 hover:-translate-y-2">
+<div class="aspect-[16/9] relative overflow-hidden">
+<img alt="Project Three" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Modern digital form interface with progress indicators" src="images/website.JPG"/>
+<div class="absolute top-4 left-4 flex gap-2">
+<span class="bg-primary/90 text-on-primary text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest backdrop-blur-sm font-label">Web Development</span>
+</div>
+</div>
+<div class="p-8">
+<h4 class="text-2xl font-headline text-primary mb-3">School Enrollment Management System</h4>
+<p class="text-on-surface-variant font-body mb-6">A comprehensive React-based application for streamlining the school enrollment process, from parent information to document submission.</p>
+<div class="flex flex-wrap gap-2">
+<span class="text-xs font-bold text-on-tertiary-fixed-variant bg-tertiary-fixed-dim/30 px-3 py-1 rounded">React</span>
+<span class="text-xs font-bold text-on-tertiary-fixed-variant bg-tertiary-fixed-dim/30 px-3 py-1 rounded">JavaScript</span>
+<span class="text-xs font-bold text-on-tertiary-fixed-variant bg-tertiary-fixed-dim/30 px-3 py-1 rounded">Form Validation</span>
+</div>
+<div class="mt-4 text-sm text-on-surface-variant">
+<strong>Purpose:</strong> Digitize and simplify the complex enrollment workflow for Nu-Vision High School.<br>
+<strong>Impact:</strong> Reduced enrollment processing time by 50% and improved data accuracy through automated validation.
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 w-full py-12 px-8 mt-24">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto gap-6">
+<div class="space-y-4 text-center md:text-left">
+<div class="font-headline text-lg text-blue-950">Daniella.BizTech</div>
+<p class="text-slate-500 uppercase tracking-widest text-xs font-body">© 2024 Daniella | Nu-Vision High School Business Technology</p>
+</div>
+<div class="flex gap-8">
+<a class="text-slate-500 uppercase tracking-widest text-xs font-label hover:text-blue-900 transition-all" href="#">LinkedIn</a>
+<a class="text-slate-500 uppercase tracking-widest text-xs font-label hover:text-blue-900 transition-all" href="#">GitHub</a>
+<a class="text-slate-500 uppercase tracking-widest text-xs font-label hover:text-blue-900 transition-all" href="#">Portfolio Archive</a>
+</div>
+</div>
+</footer>
+</body></html>
